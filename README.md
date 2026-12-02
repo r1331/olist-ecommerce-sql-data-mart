@@ -16,7 +16,7 @@ This project prioritizes **SQL-first engineering (~80%)** supported by **focused
 ### High-Level Data Flow
 1. **Ingestion & Sanitization (`01_setup_and_load.sql`):** Reproducible database creation, relational constraints, and bulk CSV ingestion using `LOAD DATA LOCAL INFILE` with `@` variables and `NULLIF()` for handling null values.
 2. **Staging & Analytical Views (`02_analytical_views.sql`):** A centralized `clean_orders_view` that feeds downstream analytical views built with CTEs, window functions (`LAG`, `NTILE`, `DENSE_RANK`, `SUM() OVER`), and `CASE` logic.
-3. **Optimization & Programmability (`03_optimization_and_automation.sql`):** Composite indexing verified with `EXPLAIN` alongside a  Stored Procedure (`sp_get_state_performance_report`) with parameters for on-demand state reporting.
+3. **Optimization & Programmability (`03_optimization_and_automation.sql`):** Composite indexing, alongside a Stored Procedure (`sp_get_state_performance_report`) with parameters for on-demand state reporting.
 4. **Presentation Layer:** Power BI reads pre-consolidated SQL views to provide a single page executive summary.
 
 ---
@@ -78,8 +78,18 @@ olist-ecommerce-sql-data-mart/
 ├── assets/
 │   ├── erd_schema.png
 │   └── powerbi_executive_dashboard.png
+├── datasets/
+│   ├── olist_customers_dataset.csv
+│   ├── olist_order_items_dataset.csv
+│   ├── olist_order_payments_dataset.csv
+│   ├── olist_orders_dataset.csv
+│   ├── olist_products_dataset.csv
+│   ├── product_category_name_translation.csv
+├── docs/
+│   ├── documentation.md
 ├── sql_scripts/
 │   ├── 01_setup_and_load.sql
+│   ├── data_exploration.sql
 │   ├── 02_analytical_views.sql
 │   └── 03_optimization_and_automation.sql
 └── README.md
