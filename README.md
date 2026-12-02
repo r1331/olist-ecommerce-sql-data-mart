@@ -78,20 +78,13 @@ olist-ecommerce-sql-data-mart/
 ├── assets/
 │   ├── erd_schema.png
 │   └── powerbi_executive_dashboard.png
-├── datasets/
-│   ├── olist_customers_dataset.csv
-│   ├── olist_order_items_dataset.csv
-│   ├── olist_order_payments_dataset.csv
-│   ├── olist_orders_dataset.csv
-│   ├── olist_products_dataset.csv
-│   ├── product_category_name_translation.csv
 ├── docs/
 │   ├── documentation.md
 ├── sql_scripts/
 │   ├── 01_setup_and_load.sql
-│   ├── data_exploration.sql
 │   ├── 02_analytical_views.sql
 │   └── 03_optimization_and_automation.sql
+│   ├── data_exploration.sql
 └── README.md
 ```
 
