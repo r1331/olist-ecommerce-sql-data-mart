@@ -52,7 +52,7 @@ Descriptive tables providing business context for filtering, grouping, and segme
 
 ## Key Analytical Queries, Insights & Business Recommendations
 
-![Power BI Executive Dashboard](assets/powerbi_executive_dashboard.png)
+![Power BI Executive Dashboard](assets/powerbi_executive_dashboard.pdf)
 
 1. **Total Revenue and MoM growth trends (`vw_monthly_growth_revenue`)**
    * **Insight:** Tracks monthly delivered order volume, total revenue, prior-month revenue (`LAG()`), and MoM growth percentage across commercial operating months (`[Insert Peak Month & Revenue]`).
